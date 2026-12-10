@@ -12,7 +12,7 @@ def hello_dag():
 
     @task
     def say_hello():
-        print("Hello Bhawani! My first DAG is running successfully.")
+        print("Hello My first DAG is running successfully.")
 
     say_hello()
 
